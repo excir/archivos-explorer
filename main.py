@@ -199,7 +199,11 @@ async def explore_and_export_csv_async(parent_id, batch_size=10):
 
 
 if __name__ == "__main__":
-    TARGET_ID = "9e29f9d5db1649a385f8fa072ab8e1d3"
+    if len(sys.argv) > 1:
+        TARGET_ID = sys.argv[1]
+    else:
+        print("Aucun ID cible spécifié. Utilisation de l'ID par défaut.")
+        sys.exit(1)
 
     # Lancement de la boucle d'événements asynchrones
     asyncio.run(explore_and_export_csv_async(TARGET_ID, batch_size=10))
