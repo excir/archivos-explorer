@@ -8,3 +8,5 @@
 1. Run `uv run main.py <TARGET_ID>` to run the application.
 
 It will explore the Archivos repository and export the results to a CSV file named `<TARGET_ID>.csv` next to the script.
+
+enjoy :)
