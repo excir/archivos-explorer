@@ -5,5 +5,6 @@
 2. Go to the project directory and run `uv sync`
 
 ## How to Run
-1. Change the value of TARGET_ID in main.py
-2. Run `uv run main.py` to run the application.
+1. Run `uv run main.py <TARGET_ID>` to run the application.
+
+It will explore the Archivos repository and export the results to a CSV file named `<TARGET_ID>.csv` next to the script.
